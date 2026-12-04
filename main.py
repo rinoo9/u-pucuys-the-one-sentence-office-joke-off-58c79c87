@@ -7,7 +7,7 @@ Writes one original office-life joke, in a single sentence, to
 
 import os
 
-ENTRY = "HR rebranded our layoffs as 'career liberation', which explains why my desk plant is the only one of us still employed."
+ENTRY = "After HR rebranded the layoffs as 'career liberation', my desk plant became our most senior employee."
 
 
 def main() -> None:
