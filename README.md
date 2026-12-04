@@ -8,11 +8,11 @@ Entry for the [make.fun](https://make.fun/bounty/u-pucuys-the-one-sentence-offic
 
 ## The entry
 
-> HR rebranded our layoffs as 'career liberation', which explains why my desk plant is the only one of us still employed.
+> After HR rebranded the layoffs as 'career liberation', my desk plant became our most senior employee.
 
 ## How it works
 
-`main.py` (Python 3) writes that single sentence to `/output/entry.txt` — 119 characters, deterministic, byte-identical on every run.
+`main.py` (Python 3) writes that single sentence to `/output/entry.txt` — 101 characters, deterministic, byte-identical on every run.
 
 ```sh
 python3 main.py
