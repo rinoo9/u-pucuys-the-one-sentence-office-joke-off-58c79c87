@@ -4,17 +4,16 @@
 
 # The One-Sentence Office Joke-Off
 
-Entry for the [make.fun](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87) bounty **The One-Sentence Office Joke-Off** — one original office-life joke in a single sentence, short enough to read in a breath and whole enough to land on its own.
-
-## The entry
-
-> After HR rebranded the layoffs as 'career liberation', my desk plant became our most senior employee.
+> The office printer jammed on my resignation letter, so technically I'm still employed by a paper jam.
 
 ## How it works
 
-`main.py` (Python 3) writes that single sentence to `/output/entry.txt` — 101 characters, deterministic, byte-identical on every run.
+Run `python3 main.py`, then read the entry:
 
 ```sh
 python3 main.py
 cat /output/entry.txt
 ```
+
+The program writes one sentence (101 characters) to `/output/entry.txt`,
+deterministically — the same bytes on every run.
